@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 48 48"
+   width="48"
+   height="48"
+   version="1.1"
+   id="svg24"
+   sodipodi:docname="icon-browser_mod3.svg"
+   inkscape:version="1.4.4 (unknown)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview24"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="11.479167"
+     inkscape:cx="26.482758"
+     inkscape:cy="23.999999"
+     inkscape:window-width="1366"
+     inkscape:window-height="750"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg24" />
+  <defs
+     id="defs6">
+    <linearGradient
+       id="windowBg"
+       x1="3"
+       y1="3"
+       x2="3"
+       y2="41"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-1.5680581,-1.5680581)">
+      <stop
+         offset="0%"
+         stop-color="#31363b"
+         id="stop1" />
+      <stop
+         offset="100%"
+         stop-color="#232629"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="canvasBg"
+       x1="4.6177407"
+       y1="10.827806"
+       x2="4.6177407"
+       y2="42.228443"
+       gradientTransform="matrix(1.0827806,0,0,0.92354815,-1.5680581,-1.5680581)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#fcfcfc"
+         id="stop3" />
+      <stop
+         offset="100%"
+         stop-color="#eff0f1"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       id="longShadow"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0%"
+         stop-color="#000000"
+         stop-opacity="0.16"
+         id="stop5" />
+      <stop
+         offset="100%"
+         stop-color="#000000"
+         stop-opacity="0"
+         id="stop6" />
+    </linearGradient>
+    <clipPath
+       id="canvasClip">
+      <rect
+         x="5"
+         y="10"
+         width="34"
+         height="29"
+         rx="2"
+         id="rect6" />
+    </clipPath>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#longShadow"
+       id="linearGradient24"
+       x1="7.8694708"
+       y1="14.581667"
+       x2="27.311693"
+       y2="34.023889"
+       gradientTransform="scale(1.0801234,0.9258201)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#longShadow"
+       id="linearGradient25"
+       x1="24.690269"
+       y1="13.94274"
+       x2="40.182202"
+       y2="29.434673"
+       gradientTransform="scale(1.0327956,0.96824584)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#longShadow"
+       id="linearGradient26"
+       x1="8.4409715"
+       y1="29.262035"
+       x2="25.322915"
+       y2="46.143978"
+       gradientTransform="scale(1.1254629,0.88852332)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#longShadow"
+       id="linearGradient27"
+       x1="23.836565"
+       y1="27.26903"
+       x2="39.568697"
+       y2="43.001163"
+       gradientTransform="scale(1.0488088,0.95346259)"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     clip-path="url(#canvasClip)"
+     id="g20"
+     transform="matrix(1.6359719,0,0,1.6359719,-10.186654,-19.075272)">
+    <polygon
+       points="29.5,24.5 19.5,31.5 8.5,20.5 18.5,13.5 "
+       fill="url(#longShadow)"
+       id="polygon9"
+       style="display:none;fill:url(#linearGradient24)" />
+    <polygon
+       points="41.5,20.5 34.5,28.5 25.5,20.5 34.5,13.5 "
+       fill="url(#longShadow)"
+       id="polygon10"
+       style="display:none;fill:url(#linearGradient25)" />
+    <polygon
+       points="28.5,37 20.5,41 9.5,34 17.5,26 "
+       fill="url(#longShadow)"
+       id="polygon11"
+       style="display:none;fill:url(#linearGradient26)" />
+    <polygon
+       points="25,34.5 32.5,26 41.5,35 33.5,41 "
+       fill="url(#longShadow)"
+       id="polygon12"
+       style="display:none;fill:url(#linearGradient27)" />
+    <g
+       transform="translate(8,12)"
+       id="g13">
+      <path
+         d="M 1,2 A 1,1 0 0 1 2,1 h 3.2 l 1.4,1.4 h 3.9 a 1,1 0 0 1 1,1 v 5.1 a 1,1 0 0 1 -1,1 H 2 a 1,1 0 0 1 -1,-1 z"
+         fill="#1d99f3"
+         id="path12" />
+      <path
+         d="m 1,3.8 h 10.5 v 4.7 a 1,1 0 0 1 -1,1 H 2 a 1,1 0 0 1 -1,-1 z"
+         fill="#3daee9"
+         id="path13" />
+    </g>
+    <path
+       d="m 30,12.2 1.45,2.94 3.25,0.47 -2.35,2.29 0.55,3.23 -2.9,-1.53 -2.9,1.53 0.55,-3.23 -2.35,-2.29 3.25,-0.47 z"
+       fill="#f67400"
+       id="path14"
+       style="display:inline" />
+    <g
+       transform="translate(13.8,30.2)"
+       id="g15">
+      <path
+         d="m -1.1,-5.2 h 2.2 l 0.38,1.3 c 0.38,0.1 0.75,0.28 1.05,0.48 L 3.75,-4.07 5.3,-2.52 4.65,-1.3 c 0.2,0.3 0.38,0.67 0.48,1.05 l 1.3,0.38 v 2.2 L 5.13,2.71 C 5.03,3.09 4.85,3.46 4.65,3.76 L 5.3,4.98 3.75,6.53 2.53,5.88 C 2.23,6.08 1.86,6.26 1.48,6.36 L 1.1,7.66 H -1.1 L -1.48,6.36 C -1.86,6.26 -2.23,6.08 -2.53,5.88 L -3.75,6.53 -5.3,4.98 -4.65,3.76 C -4.85,3.46 -5.03,3.09 -5.13,2.71 l -1.3,-0.38 v -2.2 l 1.3,-0.38 c 0.1,-0.38 0.28,-0.75 0.48,-1.05 l -0.65,-1.22 1.55,-1.55 1.22,0.65 c 0.3,-0.2 0.67,-0.38 1.05,-0.48 z"
+         fill="#2ecc71"
+         id="path15"
+         style="display:inline" />
+      <circle
+         cx="0"
+         cy="0"
+         r="2"
+         fill="#eff0f1"
+         id="circle15" />
+    </g>
+    <g
+       transform="translate(25,25)"
+       id="g19">
+      <path
+         d="m 1,0 h 5.5 l 2.8,2.8 v 6.4 a 1,1 0 0 1 -1,1 H 1 A 1,1 0 0 1 0,9.2 V 1 A 1,1 0 0 1 1,0 Z"
+         fill="#9b59b6"
+         id="path16" />
+      <path
+         d="M 6.5,0 9.3,2.8 H 6.5 Z"
+         fill="#8e44ad"
+         id="path17" />
+      <rect
+         x="1.8"
+         y="4.1999998"
+         width="4.5999999"
+         height="0.85000002"
+         rx="0.24450302"
+         fill="#eff0f1"
+         opacity="0.85"
+         id="rect17"
+         ry="0.24450302" />
+      <rect
+         x="1.8"
+         y="6"
+         width="5.5"
+         height="0.85000002"
+         rx="0.24450302"
+         fill="#eff0f1"
+         opacity="0.85"
+         id="rect18"
+         ry="0.24450302" />
+      <rect
+         x="1.8"
+         y="7.8000002"
+         width="3.8"
+         height="0.85000002"
+         rx="0.24450302"
+         fill="#eff0f1"
+         opacity="0.85"
+         id="rect19"
+         ry="0.24450302" />
+    </g>
+  </g>
+  <g
+     id="g24"
+     transform="matrix(1.6691964,0,0,1.6691964,-30.153043,-29.717472)">
+    <circle
+       cx="32.5"
+       cy="33.400002"
+       fill="#000000"
+       opacity="0.24"
+       id="circle20"
+       style="display:none"
+       r="8.3999996" />
+    <line
+       x1="38.200001"
+       y1="39.099998"
+       x2="44.200001"
+       y2="45.099998"
+       stroke="#000000"
+       stroke-width="5.2"
+       stroke-linecap="round"
+       opacity="0.24"
+       id="line20"
+       style="display:none"
+       inkscape:transform-center-x="0.34845735"
+       inkscape:transform-center-y="0.78402905" />
+    <line
+       x1="38.200001"
+       y1="38.200001"
+       x2="44.200001"
+       y2="44.200001"
+       stroke="#fcfcfc"
+       stroke-width="5.4"
+       stroke-linecap="round"
+       id="line21"
+       style="display:none" />
+    <circle
+       cx="32.5"
+       cy="32.5"
+       r="8.3999996"
+       fill="#fcfcfc"
+       id="circle21"
+       style="display:inline;fill:#5e666e;fill-opacity:1" />
+    <line
+       x1="37.799999"
+       y1="37.799999"
+       x2="40.599998"
+       y2="40.599998"
+       stroke="#232629"
+       stroke-width="3.2"
+       stroke-linecap="butt"
+       id="line22"
+       style="display:inline;stroke:#5e666e;stroke-opacity:1" />
+    <line
+       x1="40.400002"
+       y1="40.400002"
+       x2="44.200001"
+       y2="44.200001"
+       stroke="#1d99f3"
+       stroke-width="3.8"
+       stroke-linecap="round"
+       id="line23"
+       style="display:inline;stroke:#af6e09;stroke-opacity:1" />
+    <circle
+       cx="32.5"
+       cy="32.5"
+       r="6.8000002"
+       fill="#3daee9"
+       id="circle23"
+       style="display:inline" />
+    <circle
+       cx="32.5"
+       cy="32.5"
+       r="4.8000002"
+       fill="#e3f2fd"
+       id="circle24"
+       style="display:inline" />
+    <path
+       d="m 29.6,30.6 a 3.9,3.9 0 0 1 4.8,-0.9 l -4.8,4.8 a 3.9,3.9 0 0 1 0,-3.9 z"
+       fill="#ffffff"
+       opacity="0.75"
+       id="path24"
+       style="display:inline" />
+  </g>
+</svg>
