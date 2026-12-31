@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+    <!-- L'ID deve avere 3 parti (es. io.github.tuoutente.QIconBrowser) -->
+    <id>io.github.MarioUnoDueTreQuattro.QIconBrowser</id>
+
+    <name>QIconBrowser</name>
+    <summary>Icon browser for Qt6/freedesktop themes</summary>
+
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>MIT</project_license>
+
+    <!-- Consigliato: info sullo sviluppatore (formato standard recente) -->
+    <developer id="io.github.MarioUnoDueTreQuattro">
+        <name>Andrea G.</name>
+    </developer>
+
+    <description>
+        <p>
+            QIconBrowser is a utility designed for developers and designers to easily
+            browse, search, and inspect system icons provided by Qt6 and freedesktop
+            icon themes.
+        </p>
+        <p>Key features:</p>
+        <ul>
+            <li>Browse all installed freedesktop icon themes</li>
+            <li>Search icons by name in real time</li>
+            <li>Preview icons at different sizes and states</li>
+            <li>Copy icon names directly to the clipboard</li>
+        </ul>
+    </description>
+
+    <!-- Link utili mostrati negli store -->
+    <url type="homepage">https://github.com/MarioUnoDueTreQuattro/QIconBrowser</url>
+    <url type="bugtracker">https://github.com/MarioUnoDueTreQuattro/QIconBrowser</url>
+    <url type="vcs-browser">https://github.com/MarioUnoDueTreQuattro/QIconBrowser</url>
+
+    <!-- Obbligatorio per apparire negli store grafici (almeno 1 screenshot) -->
+    <screenshots>
+        <screenshot type="default">
+            <caption>Main window showing icon themes and search</caption>
+            <!-- Usa un link diretto all'immagine (es. https://githubusercontent.com) -->
+            <image>https://githubusercontent.com</image>
+        </screenshot>
+    </screenshots>
+
+    <!-- Collega il metainfo al file .desktop (deve combaciare con l'ID) -->
+    <launchable type="desktop-id">io.github.MarioUnoDueTreQuattro.QIconBrowser.desktop</launchable>
+
+    <!-- Indispensabile per gli store moderni -->
+    <content_rating type="oars-1.1" />
+
+    <!-- Parole chiave per facilitare la ricerca negli store -->
+    <keywords>
+        <keyword>icon</keyword>
+        <keyword>theme</keyword>
+        <keyword>qt</keyword>
+        <keyword>qt6</keyword>
+        <keyword>freedesktop</keyword>
+        <keyword>developer</keyword>
+    </keywords>
+
+    <releases>
+        <release version="1.0.0" date="2026-12-31">
+            <description>
+                <p>Initial release of QIconBrowser.</p>
+            </description>
+        </release>
+    </releases>
+</component>

@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.21)
 
 project(qiconbrowser
     VERSION 0.1.0
-    DESCRIPTION "Icon browser for Qt/freedesktop themes"
+    DESCRIPTION "Icon browser for Qt6/freedesktop themes"
     LANGUAGES CXX
 )
 
@@ -72,7 +72,7 @@ include(GNUInstallDirs)
 install(TARGETS qiconbrowser RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/qiconbrowser.desktop
     DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
-install(FILES data/qiconbrowser.svg
+install(FILES data/QIconBrowser.svg
     DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 install(FILES data/qiconbrowser.metainfo.xml
     DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
@@ -90,19 +90,20 @@ add_test(NAME tst_iconthemeindex COMMAND tst_iconthemeindex)
 
 # --- CPack RPM ---
 set(CPACK_PACKAGE_NAME "qiconbrowser")
-set(CPACK_PACKAGE_VENDOR "qiconbrowser")
+set(CPACK_PACKAGE_VENDOR "Andrea G.")
 set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "${PROJECT_DESCRIPTION}")
 set(CPACK_PACKAGE_VERSION "${PROJECT_VERSION}")
 set(CPACK_PACKAGE_INSTALL_DIRECTORY "qiconbrowser")
 set(CPACK_RESOURCE_FILE_LICENSE "${CMAKE_SOURCE_DIR}/LICENSE")
-set(CPACK_PACKAGE_CONTACT "Your Name <you@example.com>")
-
+set(CPACK_PACKAGE_CONTACT "Andrea G. <andreagi0@yahoo.it>")
+set(CPACK_PACKAGE_HOMEPAGE_URL "https://github.com/MarioUnoDueTreQuattro/QIconBrowser")
 set(CPACK_GENERATOR "RPM")
 set(CPACK_RPM_PACKAGE_LICENSE "MIT")
 set(CPACK_RPM_PACKAGE_GROUP "Development/Tools")
-set(CPACK_RPM_PACKAGE_REQUIRES "qt6-base >= 6.5")
-set(CPACK_RPM_FILE_NAME "qiconbrowser-${PROJECT_VERSION}-1.${CMAKE_SYSTEM_PROCESSOR}.rpm")
-set(CPACK_RPM_PACKAGE_AUTOREQ "no")
+set(CPACK_RPM_PACKAGE_AUTOREQ "yes")
+set(CPACK_RPM_PACKAGE_RELEASE "1.opensuse.tumbleweed")
+set(CPACK_RPM_FILE_NAME "${CPACK_PACKAGE_NAME}-${CPACK_PACKAGE_VERSION}-1.opensuse.tumbleweed.${CMAKE_SYSTEM_PROCESSOR}.rpm")
+
 set(CPACK_RPM_EXCLUDE_FROM_AUTO_FILELIST_ADDITION
     "/usr/share/applications"
     "/usr/share/icons"

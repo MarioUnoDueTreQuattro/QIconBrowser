@@ -82,6 +82,7 @@ CMakeLists.txt.user*
 .uic/
 /build*/
 /.qtcreator/
+/data/icon-browser_mod3.svg
 build/
 build-*/
 CMakeLists.txt.user*
@@ -89,4 +90,8 @@ CMakeLists.txt.user*
 *.ts.bak
 .qtc_clangd/
 .cache/
+/data/QIconBrowser_bak.svg
+/data/icon-browser_mod.svg
 compile_commands.json
+
+/data/icon-browser_mod2.svg

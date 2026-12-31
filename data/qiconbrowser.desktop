@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=QIconBrowser
+GenericName=Icon browser for Qt6/freedesktop themes
+Comment=Icon browser for Qt6/freedesktop themes
+Icon=QIconBrowser
+Exec=qiconbrowser
+Terminal=false
+Actions=
+Categories=Development;Qt;
+StartupNotify=true
+StartupWMClass=qiconbrowser
